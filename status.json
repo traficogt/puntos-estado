@@ -1,34 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T13:41:57.365Z",
+  "generatedAt": "2026-11-29T21:27:27.936Z",
   "startedAt": "2026-11-16T03:46:36.670Z",
   "components": [
     {
       "id": "sitio",
       "state": "up",
-      "checkedAt": "2026-11-29T13:41:52.862Z"
+      "checkedAt": "2026-11-29T21:27:23.996Z"
     },
     {
       "id": "acceso",
       "state": "up",
-      "checkedAt": "2026-11-29T13:41:53.683Z"
+      "checkedAt": "2026-11-29T21:27:24.571Z"
     },
     {
       "id": "sistema",
       "state": "up",
-      "checkedAt": "2026-11-29T13:41:53.929Z"
+      "checkedAt": "2026-11-29T21:27:25.091Z"
     },
     {
       "id": "ayuda",
       "state": "up",
-      "checkedAt": "2026-11-29T13:41:54.718Z"
+      "checkedAt": "2026-11-29T21:27:25.606Z"
     },
     {
       "id": "soporte",
       "state": "up",
-      "checkedAt": "2026-11-29T13:41:54.962Z"
+      "checkedAt": "2026-11-29T21:27:25.795Z"
     }
   ],
   "incidents": [],
-  "incidentsCheckedAt": "2026-11-29T13:41:57.365Z"
+  "incidentsCheckedAt": "2026-11-29T21:27:27.936Z"
 }
